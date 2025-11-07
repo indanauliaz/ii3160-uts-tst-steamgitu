@@ -1,0 +1,82 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Public API Visualization</title>
+    <style>
+        body { 
+            font-family: system-ui, -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Oxygen, Ubuntu, Cantarell, 'Open Sans', 'Helvetica Neue', sans-serif; 
+            background-color: #1b2838; 
+            color: #c7d5e0; 
+            padding: 20px; 
+        }
+        h1, h2 { 
+            border-bottom: 1px solid #4a6784; 
+            padding-bottom: 5px; 
+            color: #ffffff;
+        }
+        .container { 
+            display: grid; 
+            grid-template-columns: repeat(auto-fill, minmax(250px, 1fr)); 
+            gap: 20px; 
+        }
+        .card { 
+            background-color: #131a24; 
+            border: 1px solid #000; 
+            padding: 15px; 
+            border-radius: 4px; 
+            box-shadow: 0 2px 5px rgba(0,0,0,0.2);
+            transition: transform 0.2s ease;
+        }
+        .card:hover {
+            transform: scale(1.03);
+        }
+        .card img { 
+            max-width: 100%; 
+            height: auto; 
+            border-radius: 4px; 
+        }
+        .card h3 { margin-top: 10px; color: #ffffff; }
+        .card p { font-size: 0.9em; }
+
+        /* Dropdown styling */
+        label {
+            font-weight: bold;
+            color: #c7d5e0;
+            margin-right: 10px;
+        }
+        select {
+            background-color: #2a475e;
+            color: #fff;
+            border: none;
+            padding: 5px 10px;
+            border-radius: 4px;
+            margin-bottom: 15px;
+        }
+        select:hover {
+            background-color: #3c6e91;
+            cursor: pointer;
+        }
+    </style>
+</head>
+<body>
+    <h1>Public API Visualization</h1>
+
+    <h2>🎮 Store Context (Game Gratis)</h2>
+    <label for="platform-select">Pilih Platform:</label>
+    <select id="platform-select">
+        <option value="pc">PC</option>
+        <option value="browser">Browser</option>
+    </select>
+    <div id="free-to-game-container" class="container"></div>
+
+    <h2>🌸 Community Context (Anime Populer)</h2>
+    <div id="jikan-container" class="container"></div>
+
+    <h2>🧩 Ekstensi Community Context (Pokémon)</h2>
+    <div id="pokeapi-container" class="container"></div>
+
+    <script src="script.js"></script>
+</body>
+</html>
